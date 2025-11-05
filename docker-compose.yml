@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  ocr_api:
+    build: .
+    container_name: fax_ocr_api
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./app:/app/app
+    environment:
+      - TZ=Asia/Kathmandu
